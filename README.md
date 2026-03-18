@@ -12,7 +12,7 @@ Historically, customer retention has been reactive—attempting to save an accou
 
 ---
 
-## 🏢 2. Business & Data Understanding
+##  2. Business & Data Understanding
 
 ### The Stakeholder & The Problem
 * **Audience:** Chief Operating Officer (COO) and Customer Success Leadership.
@@ -43,7 +43,7 @@ This project strictly adheres to the **CRISP-DM** framework and utilizes `scikit
 
 ---
 
-## 📊 4. Evaluation & Key Findings
+## 4. Evaluation & Key Findings
 
 The tuned Random Forest effectively identified the vast majority of churning customers, significantly outperforming the baseline. Furthermore, analyzing the model's feature importances revealed that churn is heavily driven by specific behaviors rather than random dissatisfaction.
 
