@@ -67,8 +67,7 @@ Based on the model's insights, the Customer Success team should implement the fo
 ## Repository Structure
 
 ```text
-├── data/
-│   ├── churn.csv                              # Raw dataset 
+│├── churn.csv                              # Raw dataset 
 ├── Phase3_Churn_Prediction.ipynb              # Main Jupyter Notebook (CRISP-DM)
 ├── Presentation_Deck.pdf                      # Slide deck for stakeholders
 └── README.md                                  # Executive summary
